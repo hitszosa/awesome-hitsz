@@ -57,6 +57,8 @@
   - [PageChen04/hitsz-srun-login](https://github.com/PageChen04/hitsz-srun-login)：完全独立的登录程序
   - [PageChen04/hitsz-net-login.user.js](https://gist.github.com/PageChen04/b1937e74d118ce02d9ed5a77e2ce3c93)：截获回调的 Userscript
 
+- [Tang-haohan/HITSZ-Login](https://github.com/Tang-haohan/HITSZ-Login)：基于 Python 的无头登录脚本，支持二维码扫码与二次认证验证码
+
 ### EasyConnect VPN 第三方客户端
 
 - [Mythologyli/zju-connect](https://github.com/Mythologyli/zju-connect)
